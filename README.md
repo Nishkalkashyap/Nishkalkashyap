@@ -1,0 +1,5 @@
+I’m a software engineer who loves building things, on screen and off it. I’m a Senior Principal Engineer at [DB Digital](https://www.linkedin.com/company/db-digital/), where I build the platforms other teams ship on: the web platform behind India’s #1 news app, and an AI agent in Slack and other agentic apps that have changed how teams across the company work. I’ve been shipping software since 2018.
+
+Outside work, I keep building. I’ve hand-wired a [macropad to control Codex](https://nishkal.in/projects/codex-micro-device/), run a small business selling [3D-printed lamps](https://nishkal.in/projects/epic-labs-3d-printed-lamps/), and built an [AI study app](https://nishkal.in/projects/alvix-ai/) for students. [Here are some of the projects I’ve built over the years.](https://nishkal.in/#projects)
+
+[nishkal.in](https://nishkal.in) · [Résumé](https://nishkal.in/resume.pdf) · [LinkedIn](https://www.linkedin.com/in/nishkalkashyap) · [X](https://x.com/nishkalkashyap) · [hello@nishkal.in](mailto:hello@nishkal.in)
